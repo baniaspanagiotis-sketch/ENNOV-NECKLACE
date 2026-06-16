@@ -4,8 +4,8 @@
 #include <BLEUtils.h>
 #include <BLE2902.h>
 
-#define BUTTON_PIN  D1            // Το κουμπί συνδέεται στο D1 και στο GND
-#define LED_PIN     LED_BUILTIN   // Ενσωματωμένο LED για οπτική επιβεβαίωση
+#define BUTTON_PIN  D1           
+#define LED_PIN     LED_BUILTIN   
 
 
 #define SERVICE_UUID        "12345678-1234-1234-1234-123456789abc"
